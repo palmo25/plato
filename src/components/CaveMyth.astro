@@ -1,0 +1,226 @@
+<section id="cave" class="cave">
+
+  <div class="container">
+
+    <span class="eyebrow">
+      REPUBBLICA - LIBRO VII
+    </span>
+
+    <h2>Il mito della caverna</h2>
+
+    <p class="intro">
+      Attraverso il mito della caverna, Platone descrive il percorso
+      dell'essere umano dall'ignoranza alla conoscenza, dalle ombre
+      alla contemplazione della verità.
+    </p>
+
+    <div class="stage">
+
+  <div class="number">01</div>
+
+  <div class="content">
+    <h3>I prigionieri</h3>
+
+    <p>
+      Gli uomini sono incatenati fin dall'infanzia e possono osservare
+      soltanto la parete davanti a loro.
+    </p>
+  </div>
+
+</div>
+<div class="stage">
+
+  <div class="number">02</div>
+
+  <div class="content">
+    <h3>Le ombre</h3>
+
+    <p>
+      Le ombre proiettate sul muro vengono scambiate per la realtà.
+    </p>
+  </div>
+
+</div>
+<div class="stage">
+
+  <div class="number">03</div>
+
+  <div class="content">
+    <h3>La liberazione</h3>
+
+    <p>
+      Uno dei prigionieri viene liberato e scopre che ciò che vedeva
+      era soltanto un'apparenza.
+    </p>
+  </div>
+
+</div>
+<div class="stage">
+
+  <div class="number">04</div>
+
+  <div class="content">
+    <h3>L'uscita dalla caverna</h3>
+
+    <p>
+      Dopo un percorso difficile, il prigioniero raggiunge il mondo esterno.
+    </p>
+  </div>
+
+</div>
+<div class="stage">
+
+  <div class="number">05</div>
+
+  <div class="content">
+    <h3>Il sole</h3>
+
+    <p>
+      Il sole rappresenta l'Idea del Bene, il principio più alto della conoscenza.
+    </p>
+  </div>
+
+</div>
+<div class="reflection">
+
+  <h3>Il significato filosofico</h3>
+
+  <p>
+    La caverna rappresenta il mondo dell'opinione e delle apparenze.
+    L'uscita dalla caverna simboleggia invece il cammino educativo
+    che conduce alla conoscenza autentica.
+  </p>
+
+</div>
+
+  </div>
+</section>
+<style>
+.cave {
+  padding: 8rem 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cave h2 {
+  font-family: "Cinzel", serif;
+  font-size: 3.5rem;
+
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cave .intro {
+  max-width: 700px;
+
+  color: var(--text-muted);
+
+  line-height: 1.8;
+
+  margin-bottom: 5rem;
+}
+.journey {
+  position: relative;
+}
+
+.journey::before {
+  content: "";
+
+  position: absolute;
+
+  left: 22px;
+  top: 0;
+  bottom: 0;
+
+  width: 2px;
+
+  background: var(--gold);
+}
+.stage {
+  display: flex;
+
+  gap: 2rem;
+
+  margin-bottom: 4rem;
+
+  position: relative;
+}
+
+.number {
+  min-width: 44px;
+  height: 44px;
+
+  border-radius: 50%;
+
+  background: var(--gold);
+
+  color: black;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+
+  z-index: 1;
+}
+
+.content {
+  background: var(--surface);
+
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  flex: 1;
+}
+
+.content h3 {
+  color: var(--gold);
+
+  margin-bottom: 1rem;
+}
+
+.content p {
+  color: var(--text-muted);
+
+  line-height: 1.8;
+}
+.reflection {
+  margin-top: 5rem;
+
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.03);
+
+  border-left: 4px solid var(--gold);
+
+  border-radius: 0 16px 16px 0;
+}
+
+.reflection h3 {
+  color: var(--gold);
+
+  margin-bottom: 1rem;
+}
+
+.reflection p {
+  color: var(--text-muted);
+
+  line-height: 1.8;
+}
+@media (max-width: 768px) {
+
+  .cave h2 {
+    font-size: 2.5rem;
+  }
+
+  .stage {
+    gap: 1rem;
+  }
+
+}
+</style>

@@ -1,19 +1,24 @@
 <nav class="navbar">
+
   <div class="logo">
-    Π
+    Π PLATONE
   </div>
 
   <div class="links">
     <a href="#biography">Platone</a>
     <a href="#ideas">Idee</a>
+    <a href="#soul">Anima</a>
+    <a href="#republic">Repubblica</a>
     <a href="#cave">Caverna</a>
   </div>
+
 </nav>
 
 <style>
 .navbar {
   position: fixed;
   top: 0;
+  left: 0;
 
   width: 100%;
 
@@ -23,19 +28,49 @@
 
   padding: 1rem 2rem;
 
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
+
+  background: rgba(15, 23, 42, 0.75);
+
+  border-bottom: 1px solid rgba(255,255,255,0.05);
 
   z-index: 100;
 }
 
 .logo {
   color: var(--gold);
+
   font-size: 2rem;
   font-weight: bold;
+
+  font-family: "Cinzel", serif;
 }
 
 .links {
   display: flex;
   gap: 2rem;
+}
+
+.links a {
+  color: var(--text-muted);
+
+  transition: all 0.3s ease;
+}
+
+.links a:hover {
+  color: var(--gold);
+}
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 1rem;
+  }
+
+  .links {
+    gap: 1rem;
+
+    font-size: 0.9rem;
+  }
+
 }
 </style>
