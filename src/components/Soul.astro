@@ -1,0 +1,181 @@
+<section id="soul" class="soul">
+
+  <div class="soul-intro">
+
+    <span class="eyebrow">
+      L'UOMO SECONDO PLATONE
+    </span>
+
+    <h2>Le tre parti dell'anima</h2>
+
+    <p class="intro">
+      Per Platone l'anima non è una realtà semplice.
+      È composta da diverse forze che devono essere armonizzate
+      affinché l'individuo possa vivere secondo giustizia.
+    </p>
+
+    <div class="myth-box">
+
+      <h3>Il mito della Biga Alata</h3>
+
+      <p class="intro">
+        Nel Fedro, Platone paragona l'anima a una biga guidata da un auriga
+        e trainata da due cavalli. Questa immagine rappresenta il conflitto
+        e l'equilibrio tra ragione, volontà e desiderio.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+<div class="chariot">
+
+  <div class="element">
+    <span>🎓</span>
+    <h4>Auriga</h4>
+    <p>Ragione</p>
+  </div>
+
+  <div class="element">
+    <span>🐎</span>
+    <h4>Cavallo Bianco</h4>
+    <p>Coraggio e volontà</p>
+  </div>
+
+  <div class="element">
+    <span>🐎</span>
+    <h4>Cavallo Nero</h4>
+    <p>Desideri e passioni</p>
+  </div>
+
+</div>
+<h3 class="section-title">
+  Dalla Biga Alata all'anima tripartita
+</h3>
+
+<div class="parts">
+
+  <div class="part">
+    <h4>🧠 Parte Razionale</h4>
+    <p>
+      Cerca la verità e deve guidare l'individuo.
+    </p>
+  </div>
+
+  <div class="part">
+    <h4>🛡️ Parte Irascibile</h4>
+    <p>
+      È la sede del coraggio e dell'onore.
+    </p>
+  </div>
+
+  <div class="part">
+    <h4>❤️ Parte Concupiscibile</h4>
+    <p>
+      Comprende desideri, piaceri e bisogni.
+    </p>
+  </div>
+
+</div>
+<div class="sources">
+
+  <h3 class="section-title">Dialoghi di riferimento</h3>
+
+  <div class="source-list">
+
+    <div class="source">
+      <strong>Fedro</strong>
+      <p>Mito della Biga Alata e ascesa dell'anima.</p>
+    </div>
+
+    <div class="source">
+      <strong>Repubblica (Libro IV)</strong>
+      <p>Teoria dell'anima tripartita.</p>
+    </div>
+
+    <div class="source">
+      <strong>Fedone</strong>
+      <p>Immortalità dell'anima e rapporto con il corpo.</p>
+    </div>
+
+  </div>
+
+</div>
+<style>
+  .soul-intro {
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+}
+
+.soul-intro .eyebrow {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+.soul-intro h2 {
+  font-family: "Cinzel", serif;
+  font-size: 3.5rem;
+
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.soul-intro .intro {
+  color: var(--text-muted);
+
+  font-size: 1.1rem;
+  line-height: 1.8;
+
+  max-width: 700px;
+}
+.chariot,
+.parts,
+.source-list {
+  display: grid;
+  gap: 2rem;
+}
+
+.chariot {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 4rem 0;
+}
+
+.parts {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 3rem 0;
+}
+
+.source-list {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.element,
+.part,
+.source {
+  background: var(--surface);
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+.element span {
+  font-size: 2rem;
+}
+
+.section-title {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+
+  .chariot,
+  .parts,
+  .source-list {
+    grid-template-columns: 1fr;
+  }
+
+}
+</style>

@@ -1,0 +1,41 @@
+<nav class="navbar">
+  <div class="logo">
+    Π
+  </div>
+
+  <div class="links">
+    <a href="#biography">Platone</a>
+    <a href="#ideas">Idee</a>
+    <a href="#cave">Caverna</a>
+  </div>
+</nav>
+
+<style>
+.navbar {
+  position: fixed;
+  top: 0;
+
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 2rem;
+
+  backdrop-filter: blur(10px);
+
+  z-index: 100;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.links {
+  display: flex;
+  gap: 2rem;
+}
+</style>

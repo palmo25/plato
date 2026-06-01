@@ -1,0 +1,144 @@
+<section id="ideas" class="ideas">
+
+  <div class="container">
+
+    <span class="eyebrow">
+      IL CUORE DEL PENSIERO PLATONICO
+    </span>
+
+    <h2>La Teoria delle Idee</h2>
+
+    <p class="intro">
+      Secondo Platone la realtà è divisa in due mondi:
+      quello sensibile, che percepiamo attraverso i sensi,
+      e quello intelligibile, accessibile soltanto tramite la ragione.
+    </p>
+
+    <div class="worlds">
+
+      <div class="world">
+        <h3>👁️ Mondo Sensibile</h3>
+
+        <ul>
+          <li>Percepito dai sensi</li>
+          <li>Mutevole</li>
+          <li>Imperfetto</li>
+          <li>Materiale</li>
+        </ul>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="world">
+        <h3>☀️ Mondo Intelligibile</h3>
+
+        <ul>
+          <li>Conosciuto dalla ragione</li>
+          <li>Eterno</li>
+          <li>Perfetto</li>
+          <li>Immateriale</li>
+        </ul>
+      </div>
+      <p class="quote">
+  "Le cose che vediamo sono soltanto copie imperfette delle Idee."
+</p>
+    </div>
+
+  </div>
+
+</section>
+<style>
+
+.ideas {
+  padding: 8rem 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-family: "Cinzel", serif;
+  font-size: 3.5rem;
+  margin: 1rem 0;
+}
+
+.intro {
+  max-width: 700px;
+  color: var(--text-muted);
+  margin-bottom: 4rem;
+}
+
+.worlds {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.divider {
+  width: 2px;
+  height: 220px;
+
+  background: var(--gold);
+
+  box-shadow: 0 0 20px rgba(212, 175, 55, .6);
+}
+
+.world {
+  background: var(--surface);
+
+  padding: 2rem;
+
+  border-radius: 16px;
+}
+
+.world h3 {
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.world ul {
+  list-style: none;
+}
+
+.world li {
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+}
+.quote {
+  margin-top: 4rem;
+
+  text-align: center;
+
+  font-style: italic;
+
+  color: var(--gold);
+
+  font-size: 1.2rem;
+}
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .worlds {
+    grid-template-columns: 1fr;
+  }
+
+  .divider {
+    width: 100%;
+    height: 2px;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+  }
+
+}
+</style>

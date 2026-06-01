@@ -1,0 +1,238 @@
+<section id="republic" class="republic">
+
+  <div class="container">
+
+    <span class="eyebrow">
+      LA REPUBBLICA
+    </span>
+
+    <h2>Lo Stato ideale</h2>
+
+    <p class="intro">
+      Nella Repubblica Platone immagina una città giusta,
+      organizzata secondo gli stessi principi che regolano
+      l'armonia dell'anima umana.
+    </p>
+
+    <div class="classes">
+
+  <div class="class-card">
+    <h3>👑 Governanti</h3>
+    <p>
+      Filosofi chiamati a guidare la città grazie alla sapienza.
+    </p>
+  </div>
+
+  <div class="class-card">
+    <h3>🛡️ Guerrieri</h3>
+    <p>
+      Difendono la città e incarnano il coraggio.
+    </p>
+  </div>
+
+  <div class="class-card">
+    <h3>⚒️ Produttori</h3>
+    <p>
+      Artigiani, agricoltori e commercianti che garantiscono il benessere materiale.
+    </p>
+  </div>
+
+</div>
+<div class="parallel">
+
+  <h3>La città come immagine dell'anima</h3>
+
+  <table>
+
+    <tr>
+      <th>Anima</th>
+      <th>Città</th>
+    </tr>
+
+    <tr>
+      <td>Parte razionale</td>
+      <td>Governanti</td>
+    </tr>
+
+    <tr>
+      <td>Parte irascibile</td>
+      <td>Guerrieri</td>
+    </tr>
+
+    <tr>
+      <td>Parte concupiscibile</td>
+      <td>Produttori</td>
+    </tr>
+
+  </table>
+
+</div>
+<div class="source-box">
+
+  <h3>Dialogo di riferimento</h3>
+
+  <p>
+    Repubblica, in particolare i Libri IV, V e VII.
+  </p>
+
+</div>
+<style>
+ .republic {
+  padding: 8rem 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.republic h2 {
+  font-family: "Cinzel", serif;
+  font-size: 3.5rem;
+
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.intro {
+  max-width: 700px;
+
+  color: var(--text-muted);
+
+  line-height: 1.8;
+
+  margin-bottom: 4rem;
+}
+
+/* =====================
+   CLASSI DELLO STATO
+===================== */
+
+.classes {
+  display: grid;
+  gap: 2rem;
+
+  margin: 4rem 0;
+}
+
+.class-card {
+  background: var(--surface);
+
+  padding: 2rem;
+
+  border-radius: 16px;
+
+  border-left: 4px solid var(--gold);
+
+  transition: transform 0.3s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-3px);
+}
+
+.class-card h3 {
+  color: var(--gold);
+
+  margin-bottom: 1rem;
+}
+
+.class-card p {
+  color: var(--text-muted);
+
+  line-height: 1.8;
+}
+
+/* =====================
+   ANIMA E CITTÀ
+===================== */
+
+.parallel {
+  margin: 5rem 0;
+}
+
+.parallel h3 {
+  color: var(--gold);
+
+  margin-bottom: 1.5rem;
+}
+
+.parallel table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background: rgba(255,255,255,0.02);
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+.parallel th,
+.parallel td {
+  padding: 1rem;
+
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.parallel th {
+  text-align: left;
+
+  color: var(--gold);
+}
+
+.parallel td {
+  color: var(--text-muted);
+}
+
+/* =====================
+   DIALOGO DI RIFERIMENTO
+===================== */
+
+.source-box {
+  margin-top: 4rem;
+
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.03);
+
+  border-left: 4px solid var(--gold);
+
+  border-radius: 0 16px 16px 0;
+}
+
+.source-box h3 {
+  color: var(--gold);
+
+  margin-bottom: 1rem;
+}
+
+.source-box p {
+  color: var(--text-muted);
+
+  line-height: 1.8;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media (max-width: 768px) {
+
+  .republic h2 {
+    font-size: 2.5rem;
+  }
+
+  .parallel {
+    overflow-x: auto;
+  }
+
+}
+
+</style>
